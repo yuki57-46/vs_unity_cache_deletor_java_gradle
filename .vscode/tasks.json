@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "gradle",
+			"id": "p:\\DevPlayLab\\Java\\vs-unity-cache-deletor-java-gradleapp:buildapp",
+			"script": "app:build",
+			"description": "Assembles and tests this project.",
+			"group": "build",
+			"project": "app",
+			"buildFile": "P:\\DevPlayLab\\Java\\vs-unity-cache-deletor-java-gradle\\app\\build.gradle.kts",
+			"rootProject": "vs_unity_cache_deletor_java_gradle",
+			"projectFolder": "p:\\DevPlayLab\\Java\\vs-unity-cache-deletor-java-gradle",
+			"workspaceFolder": "p:\\DevPlayLab\\Java\\vs-unity-cache-deletor-java-gradle",
+			"args": "",
+			"javaDebug": false,
+			"problemMatcher": [
+				"$gradle"
+			],
+			"label": "gradle: app:build"
+		}
+	]
+}

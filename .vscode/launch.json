@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch App",
+      "request": "launch",
+      "mainClass": "vs_unity_cache_deletor_java_gradle.App",
+      "projectName": "app",
+      "vmArgs": [
+        "--module-path",
+        "C:/Program Files/Java/javafx-sdk-21.0.7/lib",
+        "--add-modules",
+        "javafx.controls,javafx.fxml",
+        "-Dfile.encoding=UTF-8",
+      ]
+    }
+  ]
+}
